@@ -294,3 +294,13 @@ img,video,iframe{max-width:100%}
 .map-hotspot:hover span,.map-hotspot:focus-visible span,.map-hotspot.is-selected span{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .map-selection{margin:10px auto 0;width:max-content;max-width:100%;padding:0;background:transparent;color:#14234a;text-align:center;font-size:.95rem;font-weight:700;line-height:1.35;min-height:0}
 @media(max-width:700px){.india-map-interactive{padding:10px}.india-map-interactive .map-image-crop{aspect-ratio:1/1}.map-hotspot{width:30px;height:30px}.map-hotspot:after{inset:3px;border-width:2px}.map-hotspot span{font-size:10px;padding:5px 8px}.map-selection{font-size:.85rem}}
+
+
+/* Homepage Dhawal feature: prevent horizontal overflow and image clipping */
+html,body{max-width:100%;overflow-x:hidden}
+.dhawal-home-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:center;width:100%;min-width:0}
+.dhawal-home-feature>*{min-width:0;max-width:100%}
+.dhawal-home-feature>img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center top;border-radius:22px}
+.dhawal-home-feature h2,.dhawal-home-feature p{overflow-wrap:anywhere}
+@media(max-width:900px){.dhawal-home-feature{grid-template-columns:minmax(0,1fr);gap:26px}.dhawal-home-feature>img{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center top}.dhawal-home-feature>div{width:100%;min-width:0}}
+@media(max-width:650px){.dhawal-home-feature{gap:22px}.dhawal-home-feature>img{border-radius:18px}}
