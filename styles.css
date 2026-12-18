@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');:root{--navy:#07172f;--ink:#10213c;--muted:#66738a;--blue:#2868f5;--cyan:#19c5d8;--violet:#7653f6;--pale:#f5f7ff;--line:#e5eaf4}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);line-height:1.65}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.12;letter-spacing:-.03em}h1{font-size:clamp(2.7rem,6vw,5.3rem);margin:0 0 18px}h2{font-size:clamp(2rem,4vw,3.1rem);margin:0 0 16px}h3{margin:0 0 10px}p{color:var(--muted);margin:0 0 16px}a{text-decoration:none;color:inherit}.container{width:min(1160px,calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:9;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand img{width:180px;max-height:60px;object-fit:contain}.navlinks{display:flex;gap:23px;font-size:.9rem;font-weight:700}.navlinks a:hover,.navlinks .active{color:var(--blue)}.menu-btn{display:none}.hero{background:radial-gradient(circle at 85% 20%,#19c5d833,transparent 30%),radial-gradient(circle at 70% 90%,#7653f633,transparent 35%),var(--navy);color:#fff}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:76px 0}.hero h1{color:white}.hero h1 span{background:linear-gradient(90deg,#46dce7,#8a75ff,#ff70c5);background-clip:text;color:transparent}.hero p,.page-hero p{color:#cbd6e9;font-size:1.05rem}.hero-art img{width:100%;height:490px;object-fit:cover;border-radius:24px;box-shadow:0 24px 60px #0005}.eyebrow,.kicker{color:var(--cyan);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem;margin-bottom:14px}.btn{display:inline-block;background:linear-gradient(100deg,var(--blue),var(--violet));color:#fff;padding:13px 20px;border-radius:11px;font-weight:800;margin:8px 8px 0 0}.btn.outline{background:transparent;border:1px solid #8493ad}.section{padding:82px 0}.soft{background:var(--pale)}.dark{background:var(--navy);color:#fff}.section-head{max-width:730px;margin-bottom:34px}.section-head p{font-size:1.02rem}.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card,.video-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 8px 25px #142b5209}.card img{width:100%;height:205px;object-fit:cover;display:block}.card-body{padding:20px}.card-body p{font-size:.92rem}.pill{display:inline-block;background:#edf3ff;color:var(--blue);font-size:.73rem;font-weight:800;padding:5px 10px;border-radius:30px;margin-bottom:12px}.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}.split img,.feature-image{width:100%;max-height:470px;object-fit:cover;border-radius:22px}.page-hero{padding:64px 0;background:linear-gradient(115deg,#07172f,#102d58 65%,#332c75);color:white}.breadcrumb{color:#82dce6;font-size:.82rem;margin-bottom:14px}.value-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}.value,.achievement{background:white;border:1px solid var(--line);border-radius:15px;padding:18px}.value p,.achievement p{margin:6px 0 0}.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.video-card video{width:100%;height:270px;display:block;background:#07172f;object-fit:contain}.video-note{padding:15px 18px}.video-note p{font-size:.85rem;margin:4px 0 0}.achievement b{color:var(--blue);font-size:1.3rem}.achievement{display:flex;gap:14px}.cta{padding:42px;border-radius:22px;background:linear-gradient(110deg,#eaf1ff,#f8edff);display:flex;align-items:center;justify-content:space-between;gap:20px}.footer{background:#061328;color:white;padding:48px 0 22px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}.footer p,.footer a{color:#afbdd2}.footer-links{display:grid;gap:8px}.copyright{border-top:1px solid #263750;margin-top:28px;padding-top:16px;color:#8192aa;font-size:.85rem}.small{font-size:.85rem}@media(max-width:900px){.hero-grid,.split{grid-template-columns:1fr}.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3,.video-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){.nav{height:70px}.brand img{width:145px}.menu-btn{display:block;border:0;padding:10px 13px;border-radius:9px;background:var(--pale);font-size:1.1rem}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:18px 22px;box-shadow:0 12px 25px #0001;flex-direction:column}.navlinks.open{display:flex}.hero-grid{padding:54px 0;gap:28px}.hero-art img{height:330px}.section{padding:60px 0}.grid-4,.grid-3,.video-grid,.value-list,.footer-grid{grid-template-columns:1fr}.video-card video{height:250px}.cta{display:block;padding:26px}}
+/* Case study layout responsiveness */
+@media (max-width: 700px) {
+  .section .container > div[style*="grid-template-columns:minmax(0,1fr)"] {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+
+/* Vision & Mission split-panel treatment */
+.vm-layout{display:grid;grid-template-columns:1fr 1fr;min-height:340px;border-radius:26px;overflow:hidden;background:#eef1f4;position:relative;isolation:isolate;box-shadow:0 18px 45px rgba(16,32,72,.10)}
+.vm-panel{position:relative;min-height:340px;padding:42px 38px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.vm-vision{background:linear-gradient(135deg,#f7b900 0%,#ed6b12 46%,#c83b16 100%);color:#fff;clip-path:polygon(0 0,100% 0,47% 100%,0 100%);padding-right:27%}
+.vm-mission{background:linear-gradient(135deg,#f7f8fa 0%,#e2e7ec 100%);color:#18263a;margin-left:-14%;padding-left:30%;clip-path:polygon(42% 0,100% 0,100% 100%,0 100%)}
+.vm-icon{width:58px;height:58px;display:grid;place-items:center;opacity:.92}
+.vm-icon svg{width:58px;height:58px}
+.vm-copy{max-width:420px}
+.vm-label{font-size:clamp(1.25rem,2.5vw,1.8rem);font-weight:800;line-height:1;letter-spacing:.04em}
+.vm-copy h3{font-size:clamp(2rem,4vw,3rem);font-weight:850;line-height:.98;margin:3px 0 18px;letter-spacing:-.04em}
+.vm-copy p{font-size:1rem;line-height:1.65;max-width:390px;margin:0}
+.vm-mission .vm-copy{margin-left:5%}
+.vm-values{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:24px;padding:25px 30px;border:1px solid rgba(28,49,85,.12);border-radius:18px;background:#fff}
+.vm-values h3{margin:10px 0 0;font-size:1.35rem}
+.vm-values p{max-width:540px;margin:0;line-height:1.7;color:#526078}
+@media(max-width:760px){.vm-layout{grid-template-columns:1fr;min-height:0}.vm-panel{min-height:280px;padding:28px}.vm-vision,.vm-mission{clip-path:none;margin:0;padding:28px}.vm-mission .vm-copy{margin-left:0}.vm-values{display:block;padding:22px}.vm-values p{margin-top:12px}}
+
+
+/* Hover colour for the six focus-area titles */
+.value b{transition:color .22s ease}
+.value:hover b{color:#7138d8}
+.value:focus-within b{color:#7138d8}
+
+
+/* Hover colour for initiative card titles */
+.card .card-body h3{transition:color .22s ease}
+.card:hover .card-body h3,
+.card:focus-within .card-body h3{color:#7138d8}
+
+
+/* Interactive state markers on the India programme map */
+.india-map-interactive{position:relative;width:100%;overflow:visible;border-radius:22px;isolation:isolate}
+.india-map-interactive>img{display:block;width:100%;height:auto;max-height:none;object-fit:fill;border-radius:22px}
+.map-hotspot{position:absolute;z-index:2;width:clamp(17px,2.1vw,25px);height:clamp(17px,2.1vw,25px);padding:0;border:2px solid #fff;border-radius:50%;background:#7138d8;box-shadow:0 0 0 5px #7138d84a,0 3px 12px #10182855;cursor:pointer;animation:mapPulse 2.2s ease-in-out infinite;transform:translate(-50%,-50%)}
+.map-hotspot:nth-of-type(even){animation-delay:.45s}
+.map-hotspot span{position:absolute;left:50%;bottom:calc(100% + 12px);transform:translate(-50%,5px);padding:8px 12px;border-radius:9px;background:#101b46;color:#fff;font-size:13px;font-weight:700;line-height:1.2;white-space:nowrap;box-shadow:0 8px 24px #10182840;opacity:0;visibility:hidden;transition:opacity .18s ease,transform .18s ease;pointer-events:none}
+.map-hotspot span:after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:6px solid transparent;border-top-color:#101b46}
+.map-hotspot:hover,.map-hotspot:focus-visible{background:#ff8a00;box-shadow:0 0 0 7px #ff8a0040,0 4px 16px #10182855;animation:none;z-index:5}
+.map-hotspot:hover span,.map-hotspot:focus-visible span,.map-hotspot:active span{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.map-hotspot:focus-visible{outline:3px solid #16b8d4;outline-offset:5px}
+.state-punjab{left:19.5%;top:22.5%}.state-haryana{left:23.8%;top:28.8%}.state-rajasthan{left:13%;top:39%}
+.state-uttar-pradesh{left:31.3%;top:40%}.state-gujarat{left:9.8%;top:54.7%}.state-madhya-pradesh{left:25.4%;top:50.8%}
+.state-west-bengal{left:44.9%;top:54.7%}.state-kerala{left:17.6%;top:86.9%}
+@keyframes mapPulse{0%,100%{box-shadow:0 0 0 4px #7138d83d,0 3px 12px #10182855}50%{box-shadow:0 0 0 9px #7138d800,0 3px 15px #10182866}}
+@media(max-width:700px){.india-map-interactive{margin-top:18px}.map-hotspot span{font-size:11px;padding:6px 9px}.map-hotspot{width:16px;height:16px}}
+@media(prefers-reduced-motion:reduce){.map-hotspot{animation:none;transition:none}.map-hotspot span{transition:none}}
+
+
+/* Interactive hover, focus and press effects for initiative cards */
+.card{
+  position:relative;
+  overflow:hidden;
+  cursor:pointer;
+  transform:translateY(0) scale(1);
+  border:1px solid rgba(113,56,216,.10);
+  box-shadow:0 5px 18px rgba(16,24,40,.06);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.card>img{
+  transition:transform .45s cubic-bezier(.2,.7,.2,1),filter .3s ease;
+}
+.card .card-body h3{
+  transition:color .22s ease;
+}
+.card:hover,
+.card:focus-within{
+  transform:translateY(-8px) scale(1.015);
+  border-color:rgba(113,56,216,.48);
+  box-shadow:0 18px 38px rgba(48,35,100,.18),0 0 0 3px rgba(113,56,216,.07);
+  z-index:2;
+}
+.card:hover>img,
+.card:focus-within>img{
+  transform:scale(1.055);
+  filter:saturate(1.08);
+}
+.card:hover .card-body h3,
+.card:focus-within .card-body h3{
+  color:#7138d8;
+}
+.card:active{
+  transform:translateY(-3px) scale(1.005);
+}
+@media(prefers-reduced-motion:reduce){
+  .card,.card>img,.card .card-body h3{transition:none}
+  .card:hover,.card:focus-within,.card:active{transform:none}
+  .card:hover>img,.card:focus-within>img{transform:none}
+}
+
+/* Brand-aligned Vision & Mission panels: Dparth logo palette */
+.vm-layout{background:#080b4b;box-shadow:0 20px 48px rgba(8,11,75,.16)}
+.vm-vision{background:linear-gradient(132deg,#7414d6 0%,#4a1bd1 48%,#1737b8 100%);color:#fff}
+.vm-mission{background:linear-gradient(132deg,#08145b 0%,#102a86 52%,#087fbd 100%);color:#fff}
+.vm-panel p{color:rgba(255,255,255,.9)}
+.vm-values{border-color:rgba(112,32,218,.2);box-shadow:0 8px 24px rgba(8,11,75,.04)}
+.vm-values .pill{background:linear-gradient(90deg,#f2e8ff,#e2f8ff);color:#5517b9}
+
+/* Dhawal portrait framing: use the latest supplied original portrait in both placements */
+.dhawal-hero-photo{background:#fff;border-radius:24px;display:flex;align-items:flex-start;justify-content:center;overflow:hidden;box-shadow:0 24px 60px #0003;min-height:490px}
+.dhawal-hero-photo img{width:100%;height:490px;max-height:none;object-fit:contain;object-position:center top;border-radius:24px}
+.dhawal-story-photo{background:#fff;display:flex;align-items:flex-start;justify-content:center;overflow:hidden;border-radius:22px;min-height:400px}
+.dhawal-story-photo img{width:100%;height:500px;max-height:none;object-fit:contain;object-position:center top;border-radius:22px}
+
+/* Initiative tiles inspired by Aditya Birla Community image-led cards */
+.initiatives-showcase{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;perspective:1200px}
+.initiative-tile{position:relative;isolation:isolate;min-height:390px;border-radius:22px;overflow:hidden;background:#07133e;box-shadow:0 12px 32px rgba(7,19,62,.12);transform:translateY(0);transition:transform .55s cubic-bezier(.2,.75,.2,1),box-shadow .55s ease;opacity:0;translate:0 24px}
+.initiative-tile.is-visible{opacity:1;translate:0 0;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.75,.2,1),box-shadow .55s ease}
+.initiative-tile::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(3,10,36,.02) 15%,rgba(3,10,36,.18) 42%,rgba(3,10,36,.92) 100%);transition:background .45s ease}
+.initiative-tile>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .6s ease;filter:saturate(.92)}
+.initiative-tile-content{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:28px;color:#fff;transform:translateY(12px);transition:transform .5s cubic-bezier(.2,.75,.2,1)}
+.initiative-tile .pill{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(8px)}
+.initiative-tile h3{font-size:1.45rem;line-height:1.15;color:#fff;margin:0 0 12px;max-width:360px}
+.initiative-tile p{color:rgba(255,255,255,.86);font-size:.93rem;max-width:370px;margin:0;opacity:.9;transform:translateY(8px);transition:opacity .45s ease,transform .45s ease}
+.initiative-tile .tile-arrow{display:inline-grid;place-items:center;width:38px;height:38px;border:1px solid rgba(255,255,255,.65);border-radius:50%;margin-top:18px;font-size:1.2rem;transition:background .3s ease,color .3s ease,transform .3s ease}
+.initiative-tile:hover,.initiative-tile:focus-within{transform:translateY(-9px);box-shadow:0 24px 50px rgba(7,19,62,.24)}
+.initiative-tile:hover>img,.initiative-tile:focus-within>img{transform:scale(1.09);filter:saturate(1.12)}
+.initiative-tile:hover::before,.initiative-tile:focus-within::before{background:linear-gradient(180deg,rgba(3,10,36,.02) 0%,rgba(27,11,100,.22) 34%,rgba(7,13,65,.96) 100%)}
+.initiative-tile:hover .initiative-tile-content,.initiative-tile:focus-within .initiative-tile-content{transform:translateY(0)}
+.initiative-tile:hover p,.initiative-tile:focus-within p{opacity:1;transform:translateY(0)}
+.initiative-tile:hover .tile-arrow,.initiative-tile:focus-within .tile-arrow{background:#fff;color:#5517b9;transform:translateX(4px)}
+@media(max-width:900px){.initiatives-showcase{grid-template-columns:repeat(2,minmax(0,1fr))}.initiative-tile{min-height:360px}}
+@media(max-width:650px){.initiatives-showcase{grid-template-columns:1fr;gap:16px}.initiative-tile{min-height:350px}.dhawal-hero-photo,.dhawal-hero-photo img{min-height:0;height:390px}.dhawal-story-photo,.dhawal-story-photo img{min-height:0;height:420px}}
+@media(prefers-reduced-motion:reduce){.initiative-tile,.initiative-tile::before,.initiative-tile>img,.initiative-tile-content,.initiative-tile p,.initiative-tile .tile-arrow{transition:none}.initiative-tile{opacity:1;translate:0 0}}
+
+/* Accurate state selection and pin positions for the supplied India map */
+.map-hotspot.is-selected{background:#ff8a00;animation:none;z-index:8;box-shadow:0 0 0 8px #ff8a0040,0 4px 16px #10182866}
+.map-hotspot.is-selected span{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.map-selection{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);margin:0;padding:8px 14px;border-radius:999px;background:#101b46;color:#fff;font-size:13px;font-weight:700;box-shadow:0 4px 16px #10182830;pointer-events:none;z-index:9}
+@media(max-width:700px){.map-selection{font-size:11px;bottom:6px;padding:6px 10px}}
+
+/* Consistent interactive lift and brand-outline highlight for content boxes
+   across every page. Hover works on desktop; focus and press feedback support
+   keyboard and touch users. */
+:where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta){
+  position:relative;
+  border:1px solid rgba(40,104,245,.16);
+  border-radius:18px;
+  box-shadow:0 5px 18px rgba(16,32,72,.055);
+  transform:translateY(0);
+  transition:transform .26s ease,border-color .26s ease,box-shadow .26s ease,background-color .26s ease;
+  will-change:transform;
+}
+:where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta):hover,
+:where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta):focus-within{
+  transform:translateY(-6px);
+  border-color:rgba(40,104,245,.58);
+  box-shadow:0 16px 34px rgba(27,69,150,.13),0 0 0 3px rgba(25,197,216,.10);
+  z-index:2;
+}
+:where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta):active{
+  transform:translateY(-2px);
+  border-color:rgba(118,83,246,.72);
+  box-shadow:0 10px 24px rgba(48,35,100,.14),0 0 0 3px rgba(118,83,246,.10);
+}
+:where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta):focus-within{
+  outline:2px solid rgba(25,197,216,.32);
+  outline-offset:2px;
+}
+@media(hover:none){
+  :where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta):active{
+    transform:translateY(-3px);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  :where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta){transition:none;will-change:auto}
+  :where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta):hover,
+  :where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta):focus-within,
+  :where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta):active{transform:none}
+}
