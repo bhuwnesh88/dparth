@@ -253,3 +253,13 @@ img,video,iframe{max-width:100%}
  .map-state-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;padding:8px 4px}
  .map-state-list li{font-size:.83rem;gap:8px}
 }
+
+
+/* Startup India certificate: responsive full-image presentation */
+.startup-recognition{overflow:hidden}
+.startup-recognition .container{min-width:0}
+.startup-recognition-heading{max-width:900px}
+.startup-recognition-heading p{font-size:1rem;line-height:1.65}
+.startup-certificate{display:block;width:100%;max-width:100%;margin:28px auto 0;padding:0;overflow:hidden}
+.startup-certificate img{display:block;width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;border-radius:14px;box-shadow:0 12px 32px rgba(16,32,72,.10)}
+@media(max-width:700px){.startup-recognition .container{width:calc(100% - 40px)}.startup-certificate{margin-top:22px}.startup-certificate img{width:100%;height:auto;object-fit:contain;border-radius:10px;box-shadow:none}.startup-recognition-heading p{font-size:.92rem}}
