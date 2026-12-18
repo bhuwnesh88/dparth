@@ -236,3 +236,20 @@ img,video,iframe{max-width:100%}
 .dhawal-hero-photo img{display:block;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;object-position:center top!important;border-radius:24px}
 .dhawal-story-photo{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;align-items:flex-start!important}
 .dhawal-story-photo img{display:block;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;object-position:center top!important;border-radius:22px}
+
+
+/* Static India programme map with a readable state list beside it */
+.india-map-interactive{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(180px,.85fr);align-items:center;gap:18px;width:100%;max-width:100%;padding:18px;background:#fff;border:1px solid #e5eaf4;border-radius:22px;box-shadow:0 12px 30px rgba(16,32,72,.08);overflow:hidden}
+.india-map-interactive .map-image-crop{width:100%;aspect-ratio:.96;overflow:hidden;border-radius:14px;background:#f5f7ff;position:relative}
+.india-map-interactive .map-image-crop img{display:block;width:156.25%;max-width:none;height:auto;position:absolute;left:0;top:0;border-radius:0}
+.map-state-list{list-style:none;margin:0;padding:8px 0;display:grid;gap:13px;min-width:0}
+.map-state-list li{display:flex;align-items:center;gap:10px;color:#17243d;font-size:.94rem;font-weight:700;line-height:1.3;min-width:0}
+.state-dot{width:12px;height:12px;flex:0 0 12px;border-radius:50%;box-shadow:0 0 0 3px rgba(20,40,80,.07)}
+.dot-rajasthan{background:#e78b27}.dot-west-bengal{background:#d74c75}.dot-madhya-pradesh{background:#3b74d8}.dot-haryana{background:#27985d}.dot-gujarat{background:#12a7a0}.dot-kerala{background:#8a4bc2}.dot-punjab{background:#6946c8}.dot-uttar-pradesh{background:#e1ad28}
+@media(max-width:700px){
+ .india-map-interactive{grid-template-columns:minmax(0,1fr);gap:12px;padding:12px}
+ .india-map-interactive .map-image-crop{aspect-ratio:1.05;width:100%}
+ .india-map-interactive .map-image-crop img{width:156.25%}
+ .map-state-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;padding:8px 4px}
+ .map-state-list li{font-size:.83rem;gap:8px}
+}
