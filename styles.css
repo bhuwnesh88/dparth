@@ -176,3 +176,17 @@
   :where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta):focus-within,
   :where(.value,.achievement,.video-card,.contact-card,.contact-item,.dhawal-video-card,.vm-values,.cta):active{transform:none}
 }
+
+
+/* Milestones section: interactive title colour and achievement-card outline */
+.section-head .kicker,
+.section-head h2,
+.achievement h3{transition:color .24s ease}
+.section-head .kicker:hover,
+.section-head h2:hover{color:#7138d8}
+.achievement{border:1px solid rgba(40,104,245,.16);transition:transform .26s ease,border-color .26s ease,box-shadow .26s ease}
+.achievement:hover,
+.achievement:focus-within{border:1px solid #2868f5;outline:2px solid rgba(25,197,216,.24);outline-offset:2px;box-shadow:0 16px 34px rgba(27,69,150,.16),0 0 0 4px rgba(25,197,216,.10);transform:translateY(-6px)}
+.achievement:hover h3,
+.achievement:focus-within h3{color:#7138d8}
+@media(prefers-reduced-motion:reduce){.section-head .kicker,.section-head h2,.achievement,.achievement h3{transition:none}}
