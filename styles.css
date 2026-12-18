@@ -190,3 +190,28 @@
 .achievement:hover h3,
 .achievement:focus-within h3{color:#7138d8}
 @media(prefers-reduced-motion:reduce){.section-head .kicker,.section-head h2,.achievement,.achievement h3{transition:none}}
+
+
+/* Mobile layout containment: prevent horizontal page drift and fixed-width cards */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+body{position:relative}
+img,video,iframe{max-width:100%}
+.container{width:min(1160px,calc(100% - 40px));max-width:100%;min-width:0}
+.section,.section>.container,.section .container{min-width:0;max-width:100%}
+.initiatives-showcase{width:100%;max-width:100%;min-width:0;grid-template-columns:repeat(3,minmax(0,1fr))}
+.initiative-tile{width:100%;max-width:100%;min-width:0}
+.initiative-tile-content{left:0;right:0;min-width:0;max-width:100%;overflow-wrap:anywhere}
+@media(max-width:760px){
+  .container{width:calc(100% - 40px);margin-left:auto;margin-right:auto}
+  .initiatives-showcase{width:100%;grid-template-columns:minmax(0,1fr);gap:18px}
+  .initiative-tile{width:100%;min-width:0;min-height:340px}
+  .initiative-tile>img{width:100%;max-width:100%}
+  .initiative-tile-content{padding:22px;width:100%}
+  .initiative-tile h3,.initiative-tile p{max-width:100%;overflow-wrap:anywhere}
+  .page-hero,.section{overflow-x:clip}
+}
+@media(max-width:380px){
+  .container{width:calc(100% - 28px)}
+  .initiative-tile{min-height:310px}
+  .initiative-tile-content{padding:18px}
+}
