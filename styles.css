@@ -215,3 +215,24 @@ img,video,iframe{max-width:100%}
   .initiative-tile{min-height:310px}
   .initiative-tile-content{padding:18px}
 }
+
+
+/* Final layout correction: prevent Vision/Mission text clipping and Dhawal portrait cropping */
+.vm-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;min-height:0;overflow:hidden}
+.vm-panel{box-sizing:border-box;min-width:0;min-height:340px;padding:clamp(26px,3.2vw,48px);clip-path:none!important;margin:0!important;overflow:visible}
+.vm-vision{padding-right:clamp(26px,3.2vw,48px)!important;background:linear-gradient(132deg,#7414d6 0%,#4a1bd1 48%,#1737b8 100%)}
+.vm-mission{padding-left:clamp(26px,3.2vw,48px)!important;background:linear-gradient(132deg,#08145b 0%,#102a86 52%,#087fbd 100%)}
+.vm-copy{width:100%;max-width:100%;min-width:0;margin:0!important;overflow-wrap:anywhere;word-break:normal}
+.vm-copy p{width:100%;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.vm-copy h3{overflow-wrap:normal;word-break:normal}
+@media(max-width:760px){
+ .vm-layout{grid-template-columns:minmax(0,1fr);gap:14px;overflow:visible;background:transparent;box-shadow:none}
+ .vm-panel{width:100%;min-width:0;min-height:0;padding:28px!important;border-radius:20px;clip-path:none!important;margin:0!important}
+ .vm-copy,.vm-copy p{width:100%;max-width:100%;min-width:0}
+ .vm-values{width:100%;min-width:0;overflow-wrap:anywhere}
+}
+/* Portraits must retain the complete original image, including the top of the head. */
+.dhawal-hero-photo{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;align-items:flex-start!important}
+.dhawal-hero-photo img{display:block;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;object-position:center top!important;border-radius:24px}
+.dhawal-story-photo{height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;align-items:flex-start!important}
+.dhawal-story-photo img{display:block;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;object-position:center top!important;border-radius:22px}
