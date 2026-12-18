@@ -10,18 +10,4 @@
 <li><span class="state-dot dot-punjab"></span>Punjab</li>
 <li><span class="state-dot dot-uttar-pradesh"></span>Uttar Pradesh</li>
 </ul>
-</div></div></section><script>
-document.addEventListener("DOMContentLoaded",()=>{
- const map=document.querySelector(".india-map-interactive");
- if(!map) return;
- const buttons=[...map.querySelectorAll(".map-hotspot")];
- const status=map.querySelector(".map-selection");
- buttons.forEach(button=>button.addEventListener("click",()=>{
-   buttons.forEach(item=>{item.classList.remove("is-selected");item.setAttribute("aria-pressed","false");});
-   button.classList.add("is-selected");
-   button.setAttribute("aria-pressed","true");
-   const name=button.querySelector("span")?.textContent?.trim() || button.getAttribute("aria-label").split("—")[0].trim();
-   if(status) status.textContent=name;
- }));
-});
-</script><script>document.addEventListener("DOMContentLoaded",()=>{const cards=document.querySelectorAll(".initiative-tile");if(!("IntersectionObserver" in window)){cards.forEach(c=>c.classList.add("is-visible"));return;}const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");observer.unobserve(entry.target);}}),{threshold:.12});cards.forEach(card=>observer.observe(card));});</script></main><footer class="footer"><div class="container"><div class="footer-grid"><div><img src="assets/dparth-logo.jpg" style="width:180px;background:white;border-radius:7px;padding:5px" alt="Dparth"><p>Innovating Today. Empowering Tomorrow. Advancing learning, technology and community-led opportunity.</p></div><div><h3>Explore</h3><div class="footer-links"><a href="about.html">About</a><a href="initiatives.html">Initiatives</a><a href="testimonials.html">Testimonials</a><a href="dhawal.html">Dhawal's Story</a><a href="contact.html">Contact Us</a></div></div><div><h3>Social</h3><div class="footer-links"><a href="https://www.instagram.com/masteralphabot?evlk=MTQ1ZmRoZG1mbmo3NA==" target="_blank">Instagram</a><a href="https://youtube.com/@dhawalinnovations?si=fqwqEJ_mk4ciPtjA" target="_blank">YouTube</a></div></div></div><div class="copyright">© <span data-year></span> Dparth Innovations Private Limited.</div></div></footer><script src="script.js"></script></body></html>
+</div></div></section><script>document.addEventListener("DOMContentLoaded",()=>{const cards=document.querySelectorAll(".initiative-tile");if(!("IntersectionObserver" in window)){cards.forEach(c=>c.classList.add("is-visible"));return;}const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");observer.unobserve(entry.target);}}),{threshold:.12});cards.forEach(card=>observer.observe(card));});</script></main><footer class="footer"><div class="container"><div class="footer-grid"><div><img src="assets/dparth-logo.jpg" style="width:180px;background:white;border-radius:7px;padding:5px" alt="Dparth"><p>Innovating Today. Empowering Tomorrow. Advancing learning, technology and community-led opportunity.</p></div><div><h3>Explore</h3><div class="footer-links"><a href="about.html">About</a><a href="initiatives.html">Initiatives</a><a href="testimonials.html">Testimonials</a><a href="dhawal.html">Dhawal's Story</a><a href="contact.html">Contact Us</a></div></div><div><h3>Social</h3><div class="footer-links"><a href="https://www.instagram.com/masteralphabot?evlk=MTQ1ZmRoZG1mbmo3NA==" target="_blank">Instagram</a><a href="https://youtube.com/@dhawalinnovations?si=fqwqEJ_mk4ciPtjA" target="_blank">YouTube</a></div></div></div><div class="copyright">© <span data-year></span> Dparth Innovations Private Limited.</div></div></footer><script src="script.js"></script></body></html>
