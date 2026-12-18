@@ -263,3 +263,18 @@ img,video,iframe{max-width:100%}
 .startup-certificate{display:block;width:100%;max-width:100%;margin:28px auto 0;padding:0;overflow:hidden}
 .startup-certificate img{display:block;width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;border-radius:14px;box-shadow:0 12px 32px rgba(16,32,72,.10)}
 @media(max-width:700px){.startup-recognition .container{width:calc(100% - 40px)}.startup-certificate{margin-top:22px}.startup-certificate img{width:100%;height:auto;object-fit:contain;border-radius:10px;box-shadow:none}.startup-recognition-heading p{font-size:.92rem}}
+
+
+/* Restore clickable state markers on the India programme map */
+.india-map-interactive{display:block;grid-template-columns:minmax(0,1fr);padding:18px}
+.india-map-interactive .map-image-crop{width:100%;aspect-ratio:1.5;position:relative;overflow:hidden;border-radius:14px;background:#f5f7ff}
+.india-map-interactive .map-image-crop img{position:absolute;left:0;top:0;width:156.25%;max-width:none;height:auto;display:block}
+.map-state-list{display:none!important}
+.map-hotspot{position:absolute;z-index:2;transform:translate(-50%,-50%);width:23px;height:23px;padding:0;border:2px solid #fff;border-radius:50%;background:#7138d8;box-shadow:0 0 0 4px rgba(113,56,216,.22),0 3px 9px rgba(0,0,0,.25);cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.map-hotspot:after{content:"";position:absolute;inset:-7px;border:1px solid rgba(113,56,216,.45);border-radius:50%;animation:mapPulse 1.8s ease-out infinite}
+.map-hotspot span{position:absolute;left:50%;bottom:calc(100% + 10px);transform:translate(-50%,4px);padding:6px 10px;border-radius:7px;background:#14234a;color:#fff;font-size:12px;font-weight:700;line-height:1.2;white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .18s ease}
+.map-hotspot:hover,.map-hotspot:focus-visible,.map-hotspot.is-selected{background:#19b9c9;transform:translate(-50%,-50%) scale(1.16);box-shadow:0 0 0 5px rgba(25,185,201,.22),0 4px 12px rgba(0,0,0,.24);outline:none}
+.map-hotspot:hover span,.map-hotspot:focus-visible span,.map-hotspot.is-selected span{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.map-selection{margin:14px auto 0;width:max-content;max-width:100%;padding:9px 18px;border-radius:999px;background:#14234a;color:#fff;text-align:center;font-size:.9rem;font-weight:700;line-height:1.35;min-height:38px}
+@keyframes mapPulse{0%{transform:scale(.7);opacity:.85}100%{transform:scale(1.65);opacity:0}}
+@media(max-width:700px){.india-map-interactive{padding:12px}.india-map-interactive .map-image-crop{aspect-ratio:1.5}.map-hotspot{width:19px;height:19px}.map-hotspot span{font-size:10px;padding:5px 8px}.map-selection{font-size:.82rem}}
