@@ -278,3 +278,19 @@ img,video,iframe{max-width:100%}
 .map-selection{margin:14px auto 0;width:max-content;max-width:100%;padding:9px 18px;border-radius:999px;background:#14234a;color:#fff;text-align:center;font-size:.9rem;font-weight:700;line-height:1.35;min-height:38px}
 @keyframes mapPulse{0%{transform:scale(.7);opacity:.85}100%{transform:scale(1.65);opacity:0}}
 @media(max-width:700px){.india-map-interactive{padding:12px}.india-map-interactive .map-image-crop{aspect-ratio:1.5}.map-hotspot{width:19px;height:19px}.map-hotspot span{font-size:10px;padding:5px 8px}.map-selection{font-size:.82rem}}
+
+
+/* Full India map: square map-only viewport, no clipped south/east and no embedded legend/title */
+.india-map-interactive{display:block;min-width:0;width:100%;padding:18px;box-sizing:border-box}
+.india-map-interactive .map-image-crop{position:relative;width:100%;aspect-ratio:1/1;overflow:hidden;border-radius:14px;background:#f8fbff}
+.india-map-interactive .map-image-crop img{position:absolute;left:0;top:0;width:150%;height:100%;max-width:none;object-fit:fill;display:block}
+.india-map-interactive .map-image-crop:after{content:"";position:absolute;z-index:1;left:60%;top:0;width:40%;height:32%;background:#f8fbff;pointer-events:none}
+.map-state-list{display:none!important}
+.map-hotspot{position:absolute;z-index:2;transform:translate(-50%,-50%);width:34px;height:34px;padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer;transition:transform .2s ease}
+.map-hotspot:after{content:"";position:absolute;inset:2px;border:3px solid rgba(113,56,216,.85);border-radius:50%;background:rgba(255,255,255,.16);box-shadow:0 0 0 4px rgba(113,56,216,.16);opacity:.82;transition:all .2s ease}
+.map-hotspot span{position:absolute;left:50%;bottom:calc(100% + 7px);transform:translate(-50%,4px);padding:6px 10px;border-radius:7px;background:#14234a;color:#fff;font-size:12px;font-weight:700;line-height:1.2;white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .18s ease}
+.map-hotspot:hover,.map-hotspot:focus-visible,.map-hotspot.is-selected{transform:translate(-50%,-50%) scale(1.1);outline:none}
+.map-hotspot:hover:after,.map-hotspot:focus-visible:after,.map-hotspot.is-selected:after{border-color:#19b9c9;background:rgba(25,185,201,.25);box-shadow:0 0 0 6px rgba(25,185,201,.25),0 0 18px rgba(25,185,201,.5)}
+.map-hotspot:hover span,.map-hotspot:focus-visible span,.map-hotspot.is-selected span{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.map-selection{margin:10px auto 0;width:max-content;max-width:100%;padding:0;background:transparent;color:#14234a;text-align:center;font-size:.95rem;font-weight:700;line-height:1.35;min-height:0}
+@media(max-width:700px){.india-map-interactive{padding:10px}.india-map-interactive .map-image-crop{aspect-ratio:1/1}.map-hotspot{width:30px;height:30px}.map-hotspot:after{inset:3px;border-width:2px}.map-hotspot span{font-size:10px;padding:5px 8px}.map-selection{font-size:.85rem}}
