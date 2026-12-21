@@ -350,3 +350,57 @@ html,body{max-width:100%;overflow-x:hidden}
   transform:translateY(-6px);
 }
 .achievement:hover h3,.achievement:focus-within h3,.achievement:active h3{color:#2868f5}
+
+
+/* Live India map fix: crop the source artwork to the full India map area,
+   excluding the baked-in title/legend panel; markers use crop-relative positions. */
+.india-map-interactive{
+  display:block!important;
+  position:relative!important;
+  width:100%!important;
+  max-width:680px!important;
+  margin:18px auto 0!important;
+  padding:14px!important;
+  background:#fff!important;
+  border:1px solid #e5eaf4!important;
+  border-radius:22px!important;
+  box-shadow:0 12px 30px rgba(16,32,72,.08)!important;
+  overflow:visible!important;
+  isolation:isolate;
+}
+.india-map-interactive .map-image-crop{
+  position:relative!important;
+  width:100%!important;
+  aspect-ratio:.96!important;
+  overflow:hidden!important;
+  border-radius:14px!important;
+  background:#f5f7ff!important;
+}
+.india-map-interactive .map-image-crop img{
+  position:absolute!important;
+  display:block!important;
+  left:0!important;
+  top:0!important;
+  width:156.25%!important;
+  max-width:none!important;
+  height:auto!important;
+  border:0!important;
+  border-radius:0!important;
+}
+.map-hotspot{position:absolute!important;z-index:2;width:clamp(17px,2.1vw,25px)!important;height:clamp(17px,2.1vw,25px)!important;padding:0!important;border:2px solid #fff!important;border-radius:50%!important;background:#7138d8!important;box-shadow:0 0 0 5px #7138d84a,0 3px 12px #10182855!important;cursor:pointer;animation:mapPulse 2.2s ease-in-out infinite;transform:translate(-50%,-50%)}
+.map-hotspot span{position:absolute;left:50%;bottom:calc(100% + 12px);transform:translate(-50%,5px);padding:8px 12px;border-radius:9px;background:#101b46;color:#fff;font-size:13px;font-weight:700;line-height:1.2;white-space:nowrap;box-shadow:0 8px 24px #10182840;opacity:0;visibility:hidden;transition:opacity .18s ease,transform .18s ease;pointer-events:none}
+.map-hotspot span:after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:6px solid transparent;border-top-color:#101b46}
+.map-hotspot:hover,.map-hotspot:focus-visible,.map-hotspot.is-selected{background:#ff8a00!important;box-shadow:0 0 0 7px #ff8a0040,0 4px 16px #10182855!important;animation:none;z-index:5}
+.map-hotspot:hover span,.map-hotspot:focus-visible span,.map-hotspot.is-selected span{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.map-hotspot:focus-visible{outline:3px solid #16b8d4;outline-offset:5px}
+.state-punjab{left:30.5%!important;top:22.5%!important}
+.state-haryana{left:37.2%!important;top:28.8%!important}
+.state-rajasthan{left:20.3%!important;top:39%!important}
+.state-uttar-pradesh{left:48.9%!important;top:40%!important}
+.state-gujarat{left:15.3%!important;top:54.7%!important}
+.state-madhya-pradesh{left:39.7%!important;top:50.8%!important}
+.state-west-bengal{left:70.2%!important;top:54.7%!important}
+.state-kerala{left:27.5%!important;top:86.9%!important}
+@keyframes mapPulse{0%,100%{box-shadow:0 0 0 4px #7138d83d,0 3px 12px #10182855}50%{box-shadow:0 0 0 9px #7138d800,0 3px 15px #10182866}}
+@media(max-width:700px){.india-map-interactive{width:100%!important;margin:18px auto 0!important;padding:8px!important}.map-hotspot{width:16px!important;height:16px!important}.map-hotspot span{font-size:11px;padding:6px 9px}}
+@media(prefers-reduced-motion:reduce){.map-hotspot{animation:none;transition:none}.map-hotspot span{transition:none}}
