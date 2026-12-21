@@ -304,3 +304,49 @@ html,body{max-width:100%;overflow-x:hidden}
 .dhawal-home-feature h2,.dhawal-home-feature p{overflow-wrap:anywhere}
 @media(max-width:900px){.dhawal-home-feature{grid-template-columns:minmax(0,1fr);gap:26px}.dhawal-home-feature>img{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center top}.dhawal-home-feature>div{width:100%;min-width:0}}
 @media(max-width:650px){.dhawal-home-feature{gap:22px}.dhawal-home-feature>img{border-radius:18px}}
+
+
+/* Final correction: clean, non-overlapping Vision and Mission panels */
+.vm-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:0;
+  overflow:hidden;
+  background:transparent;
+}
+.vm-panel{
+  min-width:0;
+  min-height:340px;
+  padding:42px 38px !important;
+  overflow:visible;
+  clip-path:none !important;
+  margin:0 !important;
+}
+.vm-vision{
+  border-radius:24px 0 0 24px;
+  padding-right:38px !important;
+}
+.vm-mission{
+  border-radius:0 24px 24px 0;
+  padding-left:38px !important;
+}
+.vm-mission .vm-copy{margin-left:0 !important}
+@media(max-width:760px){
+  .vm-layout{grid-template-columns:minmax(0,1fr);gap:12px}
+  .vm-panel{min-height:280px;padding:28px !important;border-radius:20px !important}
+  .vm-vision,.vm-mission{clip-path:none !important;margin:0 !important}
+  .vm-mission .vm-copy{margin-left:0 !important}
+}
+
+/* Keep every Dhawal milestone interactive on pointer, keyboard and touch */
+.achievement{
+  transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;
+}
+.achievement:hover,.achievement:focus-within,.achievement:active{
+  border-color:#2868f5;
+  outline:2px solid rgba(25,197,216,.24);
+  outline-offset:2px;
+  box-shadow:0 16px 34px rgba(27,69,150,.16),0 0 0 4px rgba(25,197,216,.10);
+  transform:translateY(-6px);
+}
+.achievement:hover h3,.achievement:focus-within h3,.achievement:active h3{color:#2868f5}
