@@ -404,3 +404,68 @@ html,body{max-width:100%;overflow-x:hidden}
 @keyframes mapPulse{0%,100%{box-shadow:0 0 0 4px #7138d83d,0 3px 12px #10182855}50%{box-shadow:0 0 0 9px #7138d800,0 3px 15px #10182866}}
 @media(max-width:700px){.india-map-interactive{width:100%!important;margin:18px auto 0!important;padding:8px!important}.map-hotspot{width:16px!important;height:16px!important}.map-hotspot span{font-size:11px;padding:6px 9px}}
 @media(prefers-reduced-motion:reduce){.map-hotspot{animation:none;transition:none}.map-hotspot span{transition:none}}
+
+
+/* FINAL MAP ALIGNMENT FIX — preserve the complete square source image.
+   The old .map-image-crop rule enlarged the image to 156.25% and cropped it,
+   while the marker percentages were measured against the full square artwork. */
+.india-map-interactive{
+  position:relative !important;
+  display:block !important;
+  width:100% !important;
+  max-width:560px !important;
+  aspect-ratio:1 / 1 !important;
+  height:auto !important;
+  padding:0 !important;
+  margin-inline:auto !important;
+  border:0 !important;
+  border-radius:22px !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  overflow:visible !important;
+  isolation:isolate;
+}
+.india-map-interactive .map-image-crop{
+  position:relative !important;
+  width:100% !important;
+  height:100% !important;
+  aspect-ratio:1 / 1 !important;
+  overflow:visible !important;
+  border-radius:22px !important;
+  background:transparent !important;
+}
+.india-map-interactive .map-image-crop img{
+  position:static !important;
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  max-width:none !important;
+  max-height:none !important;
+  object-fit:contain !important;
+  border-radius:22px !important;
+}
+/* These coordinates are the centers of the eight white pin symbols in the
+   exact 1024 x 1024 map asset; all percentages use the same square frame. */
+.india-map-interactive .state-punjab{left:29.3% !important;top:19.7% !important}
+.india-map-interactive .state-haryana{left:33.3% !important;top:26.7% !important}
+.india-map-interactive .state-rajasthan{left:22.1% !important;top:34.0% !important}
+.india-map-interactive .state-uttar-pradesh{left:47.5% !important;top:34.5% !important}
+.india-map-interactive .state-gujarat{left:15.1% !important;top:46.9% !important}
+.india-map-interactive .state-madhya-pradesh{left:38.4% !important;top:47.2% !important}
+.india-map-interactive .state-west-bengal{left:66.2% !important;top:49.7% !important}
+.india-map-interactive .state-kerala{left:26.1% !important;top:85.2% !important}
+.india-map-interactive .map-hotspot.is-selected{
+  background:#ff8a00 !important;
+  box-shadow:0 0 0 5px rgba(255,138,0,.55),0 4px 14px rgba(16,24,40,.3) !important;
+  animation:none !important;
+  z-index:8 !important;
+}
+.india-map-interactive .map-hotspot.is-selected span{
+  opacity:1 !important;
+  visibility:visible !important;
+  transform:translate(-50%,0) !important;
+}
+@media(max-width:700px){
+  .india-map-interactive{max-width:100% !important}
+  .india-map-interactive .map-image-crop{width:100% !important;height:100% !important;aspect-ratio:1 / 1 !important}
+}
